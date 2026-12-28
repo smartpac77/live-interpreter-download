@@ -30,7 +30,7 @@
 
 - Windows 10 이상(64비트), Google Chrome, 마이크, 인터넷 연결
 - Claude API 키와 크레딧. **번역 비용은 쓴 만큼 Anthropic에 따로 내며**, 언어가 늘면 비용도 늘어납니다.
-- ChatGPT, Gemini, Claude의 월 구독으로는 사용할 수 없습니다. 구독 중이어도 Claude API 키와 크레딧이 따로 필요합니다.
+- ChatGPT, Gemini, Claude의 월 구독으로는 사용할 수 없습니다. 구독 중이어도 Claude API 키와 크레딧이 따로 필요합니다. (차후에 ChatGPT, Gemini도 추가할 예정입니다)
 
 ### 알아 두세요
 
@@ -65,7 +65,7 @@ If one language is enough, keep using the free version. For more languages, [buy
 
 - Windows 10 or later (64-bit), Google Chrome, a microphone and an internet connection
 - A Claude API key with credit. **You pay Anthropic separately for what you use**, and more languages cost more.
-- A ChatGPT, Gemini or Claude subscription does not work with this program. Even with a subscription you need a Claude API key and API credit.
+- A ChatGPT, Gemini or Claude subscription does not work with this program. Even with a subscription you need a Claude API key and API credit. (Support for ChatGPT and Gemini is planned for a later version.)
 
 ### Please note
 
