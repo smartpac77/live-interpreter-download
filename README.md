@@ -22,20 +22,20 @@
 
 ### 시작하기
 
-1. 설치한 뒤 [Claude API 키](https://platform.claude.com/settings/keys)를 넣습니다.
+1. 설치한 뒤 번역 AI를 하나 고르고 그 API 키를 넣습니다: [Claude](https://platform.claude.com/settings/keys), [ChatGPT](https://platform.openai.com/api-keys), [Gemini](https://aistudio.google.com/api-keys)
 2. [통역 시작]을 누르고, 처음 한 번 Chrome 창에서 마이크를 허용합니다.
 3. 성도는 화면의 QR 코드를 찍습니다.
 
 ### 필요한 것
 
 - Windows 10 이상(64비트), Google Chrome, 마이크, 인터넷 연결
-- Claude API 키와 크레딧. **번역 비용은 쓴 만큼 Anthropic에 따로 내며**, 언어가 늘면 비용도 늘어납니다.
-- ChatGPT, Gemini, Claude의 월 구독으로는 사용할 수 없습니다. 구독 중이어도 Claude API 키와 크레딧이 따로 필요합니다. (차후에 ChatGPT, Gemini도 추가할 예정입니다)
+- Claude, ChatGPT, Gemini 중 하나의 API 키. **번역 비용은 쓴 만큼 그 회사에 따로 내며**, 언어가 늘면 비용도 늘어납니다.
+- 월 구독은 없어도 됩니다. 구독 중이어도 API 키는 따로 만들어야 합니다. 일부 구독(Claude Max·Ultra·Team, ChatGPT Pro·Business, Google AI Pro·Ultra)에는 API에 쓸 수 있는 크레딧이 매달 들어 있습니다. 그 회사 사이트에서 연결하면 번역 비용으로 쓸 수 있습니다. 조건은 회사가 바꿀 수 있습니다.
 
 ### 알아 두세요
 
 - AI 번역이므로 틀리거나 빠지는 내용이 있을 수 있습니다. 처음 쓰는 언어는 예배 전에 그 언어를 아는 분과 시험해 보세요.
-- 음성 인식은 Chrome을, 번역은 Claude API를 사용하므로 말한 내용이 해당 서비스로 전송됩니다. 설교 기록은 사용하는 PC에 저장됩니다.
+- 음성 인식은 Chrome을, 번역은 고른 AI(Claude, ChatGPT, Gemini)의 API를 사용하므로 말한 내용이 해당 서비스로 전송됩니다. Gemini 무료 등급으로 보낸 내용은 Google이 서비스 개선에 쓸 수 있습니다. 설교 기록은 사용하는 PC에 저장됩니다.
 
 ## English
 
@@ -57,17 +57,17 @@ If one language is enough, keep using the free version. For more languages, [buy
 
 ### Getting started
 
-1. After installing, enter your [Claude API key](https://platform.claude.com/settings/keys).
+1. After installing, choose a translation AI and enter its API key: [Claude](https://platform.claude.com/settings/keys), [ChatGPT](https://platform.openai.com/api-keys) or [Gemini](https://aistudio.google.com/api-keys)
 2. Press [Start] and allow the microphone in the Chrome window the first time.
 3. The audience scans the QR code on the screen.
 
 ### Requirements
 
 - Windows 10 or later (64-bit), Google Chrome, a microphone and an internet connection
-- A Claude API key with credit. **You pay Anthropic separately for what you use**, and more languages cost more.
-- A ChatGPT, Gemini or Claude subscription does not work with this program. Even with a subscription you need a Claude API key and API credit. (Support for ChatGPT and Gemini is planned for a later version.)
+- An API key of Claude, ChatGPT or Gemini. **You pay that company separately for what you use**, and more languages cost more.
+- You do not need a subscription. With one, you still have to create an API key. Some subscriptions (Claude Max, Ultra and Team, ChatGPT Pro and Business, Google AI Pro and Ultra) include monthly credit for the API. Link it on the website of that company and it can pay for the translation. The companies may change their conditions.
 
 ### Please note
 
 - This is AI translation. It can contain mistakes or leave something out. Before using a language in a service for the first time, try it with someone who knows it.
-- Speech recognition uses Chrome and translation uses the Claude API, so what is said is sent to those services. Sermon records are stored on your PC.
+- Speech recognition uses Chrome and translation uses the API of the AI you choose (Claude, ChatGPT or Gemini), so what is said is sent to those services. Google may use what is sent on the free tier of Gemini to improve its products. Sermon records are stored on your PC.
