@@ -24,7 +24,7 @@
 
 1. 설치한 뒤 번역 AI를 하나 고르고 그 API 키를 넣습니다: [Claude](https://platform.claude.com/settings/keys), [ChatGPT](https://platform.openai.com/api-keys), [Gemini](https://aistudio.google.com/api-keys)
 2. [통역 시작]을 누르고, 처음 한 번 Chrome 창에서 마이크를 허용합니다.
-3. 성도는 화면의 QR 코드를 찍습니다.
+3. 성도는 화면의 QR 코드를 찍습니다. 임시 주소는 프로그램을 켤 때마다 새로 만들어지고 열리기까지 5~10분쯤 걸립니다. 준비되면 QR 코드가 나오니 예배 전에 미리 켜 두세요.
 
 ### 필요한 것
 
@@ -59,7 +59,7 @@ If one language is enough, keep using the free version. For more languages, [buy
 
 1. After installing, choose a translation AI and enter its API key: [Claude](https://platform.claude.com/settings/keys), [ChatGPT](https://platform.openai.com/api-keys) or [Gemini](https://aistudio.google.com/api-keys)
 2. Press [Start] and allow the microphone in the Chrome window the first time.
-3. The audience scans the QR code on the screen.
+3. The audience scans the QR code on the screen. A new temporary address is created each time the program starts and takes about 5 to 10 minutes to open. The QR code appears when it is ready, so start the program well before the service.
 
 ### Requirements
 
