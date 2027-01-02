@@ -26,6 +26,15 @@
 2. [통역 시작]을 누르고, 처음 한 번 Chrome 창에서 마이크를 허용합니다.
 3. 성도는 화면의 QR 코드를 찍습니다. 임시 주소는 프로그램을 켤 때마다 새로 만들어지고 열리기까지 5~10분쯤 걸립니다. 준비되면 QR 코드가 나오니 예배 전에 미리 켜 두세요.
 
+### 추가 용어집
+
+필요한 분은 받아서 쓰세요. 2.3.5 이상에서 쓸 수 있습니다.
+
+- **[콩글리쉬 용어집 모음](../../raw/main/glossaries/%EC%BD%A9%EA%B8%80%EB%A6%AC%EC%89%AC%20%EC%9A%A9%EC%96%B4%EC%A7%91%20%EB%AA%A8%EC%9D%8C.zip)**: 핸드폰, 컨닝, 플러팅처럼 영어와 다르게 쓰는 말
+- **[생활속 일본어 용어집 모음](../../raw/main/glossaries/%EC%83%9D%ED%99%9C%EC%86%8D%20%EC%9D%BC%EB%B3%B8%EC%96%B4%20%EC%9A%A9%EC%96%B4%EC%A7%91%20%EB%AA%A8%EC%9D%8C.zip)**: 만땅, 이빠이, 노가다처럼 생활에서 쓰는 일본어
+
+ZIP의 압축을 풀면 미국식, 영국식, 캐나다식, 호주식 파일이 있습니다. 용어집 창의 [용어집 가져오기…]에서 **하나만** 골라 넣으세요. AI로 만든 초안이며 원어민이 아직 확인하지 않았으니, 예배에 쓰기 전에 살펴봐 주세요.
+
 ### 필요한 것
 
 - Windows 10 이상(64비트), Google Chrome, 마이크, 인터넷 연결
@@ -60,6 +69,15 @@ If one language is enough, keep using the free version. For more languages, [buy
 1. After installing, choose a translation AI and enter its API key: [Claude](https://platform.claude.com/settings/keys), [ChatGPT](https://platform.openai.com/api-keys) or [Gemini](https://aistudio.google.com/api-keys)
 2. Press [Start] and allow the microphone in the Chrome window the first time.
 3. The audience scans the QR code on the screen. A new temporary address is created each time the program starts and takes about 5 to 10 minutes to open. The QR code appears when it is ready, so start the program well before the service.
+
+### Extra glossaries
+
+Optional, for version 2.3.5 or later. They help when the speaker uses Korean.
+
+- **[Konglish glossary](../../raw/main/glossaries/%EC%BD%A9%EA%B8%80%EB%A6%AC%EC%89%AC%20%EC%9A%A9%EC%96%B4%EC%A7%91%20%EB%AA%A8%EC%9D%8C.zip)**: English-looking words that mean something else in Korean
+- **[Everyday Japanese glossary](../../raw/main/glossaries/%EC%83%9D%ED%99%9C%EC%86%8D%20%EC%9D%BC%EB%B3%B8%EC%96%B4%20%EC%9A%A9%EC%96%B4%EC%A7%91%20%EB%AA%A8%EC%9D%8C.zip)**: Japanese words used in everyday Korean
+
+Unzip the file. It holds an American (미국식), British (영국식), Canadian (캐나다식) and Australian (호주식) version. Import **only one** of them with [Import glossary…] in the glossary window. These are drafts made with AI and not yet reviewed by native speakers, so please look through them before a service.
 
 ### Requirements
 
